@@ -3,7 +3,7 @@ import express from 'express';
 const app = express();
 
 app.get('/', (req, res) => {
-  res.send("Hello from Atlas TS 🚀");
+  res.send("Hello from Preview Test 2 🚀");
 });
 
 app.listen(3000, () => {
